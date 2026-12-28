@@ -6,7 +6,7 @@
 
 ### Changed
 
-- Development Ruby version to 4.0.10
+- Development Ruby version to 4.1.0
 - Claude Code directory excluded from version control
 - Dependency pull requests keeping the version they opened with
 - Minimum release age check accepting security fixes
